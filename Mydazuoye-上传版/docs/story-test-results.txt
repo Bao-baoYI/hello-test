@@ -1,0 +1,31 @@
+StoryEngine host verification | 2026-11-25T12:39:02.895Z
+Real ArkTS sources transpiled with DevEco SDK TypeScript. Hypium assertions adapted to node:assert.
+
+PASS | normal_freshStartReceivesLetter
+PASS | normal_fullJourneyUnlocksDawnWithTwelveClues
+PASS | normal_distinctChoicesProduceEchoHomeAndSilence
+PASS | normal_soloRouteAndForcedBoxRemainPlayable
+PASS | normal_keyAndTrustAreRealConditions
+PASS | boundary_midnightExactlyAllowsFinalBroadcast
+PASS | boundary_oneMinutePastMidnightChangesEnding
+PASS | boundary_trustTwoLocksThreeUnlocks
+PASS | normal_missingTapeLocksBothBroadcastOptions
+PASS | boundary_courageTwoLocksPerfectThreeUnlocks
+PASS | normal_radioMustActuallyBeConnected
+PASS | boundary_repeatedInvestigationIsIdempotent
+PASS | abnormal_wrongPuzzleCostsTimeButNeverFabricatesClues
+PASS | abnormal_malformedPuzzleInputDoesNotConsumeTime
+PASS | normal_signalChecksOrderNotOnlyNumberOfPresses
+PASS | abnormal_invalidActionPreservesState
+PASS | boundary_finishedStoryCannotBeMutated
+PASS | restore_roundTripPreservesBranchInventoryAndHistory
+PASS | restore_manualSlotDoesNotTrackActiveProgress
+PASS | restore_snapshotIsDeeplyIndependent
+PASS | abnormal_corruptAndUnsupportedSaveRejected
+PASS | abnormal_tamperedNumbersInventoryAndSlotsRejected
+PASS | normal_storyGraphHasNoBrokenLinksOrUnknownClues
+PASS | boundary_clockWrapsAtMidnight
+
+Result: 24 passed, 0 failed.
+Scope: story logic, choices, puzzles, limits, graph integrity, JSON validation, independent snapshots and manual slots.
+Device Preferences durability and ArkUI layout require native preview/device verification separately.

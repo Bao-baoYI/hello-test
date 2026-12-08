@@ -1,0 +1,24 @@
+class=PatrolEngine
+test=normal_completesOrderedRoute
+result=Success
+test=normal_returnsAndResumesFromSavedCheckpoint
+result=Success
+test=normal_detoursWithoutCrossingBlockedGate
+result=Success
+test=normal_waitsAndContinuesWhenGateClears
+result=Success
+test=boundary_equalReturnThresholdDoesNotFire
+result=Success
+test=boundary_equalChargeThresholdResumes
+result=Success
+test=boundary_manualPausePreservesPositionAndBattery
+result=Success
+test=abnormal_rejectsInvalidInputsAndPreservesConfiguration
+result=Success
+test=abnormal_depletedRobotStopsUntilReset
+result=Success
+test=restore_snapshotKeepsRulesRouteAndPosition
+result=Success
+test=abnormal_rejectsCorruptSnapshot
+result=Success
+Tests run: 11, Failure: 0, Error: 0, Pass: 11, Ignore: 0
