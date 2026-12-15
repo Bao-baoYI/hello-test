@@ -1,0 +1,23 @@
+name: rename-mydazuoye
+on:
+  push:
+    paths:
+      - '.github/workflows/rename-mydazuoye.yml'
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename folder
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d "Mydazuoye-上传版" ] && [ ! -d "Mydazuoye" ]; then
+            git mv "Mydazuoye-上传版" "Mydazuoye"
+            git commit -m "chore: rename project folder to Mydazuoye"
+            git push
+          else
+            echo "skip"
+          fi
