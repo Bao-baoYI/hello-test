@@ -31,7 +31,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1 -Task test
 
 ![剧情阅读](docs/screenshots/剧情阅读.png)
 
-已验证首页封面与阅读页的原生渲染。后续设备录屏和更多页面截图可在正式部署后补充；本轮未生成操作录屏，也未上传 GitHub。
+已验证首页封面与阅读页的原生渲染。应用操作演示视频见 [docs/雾港来信-演示视频.mp4](docs/雾港来信-演示视频.mp4)（74 秒，720×1560，录制自 DevEco Studio 原生预览器的实际运行画面）。
 
 ## 可玩的内容
 
