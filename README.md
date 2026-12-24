@@ -4,13 +4,13 @@
 
 使用 **ArkTS + ArkUI** 原生开发的 HarmonyOS 互动叙事应用，对应主题一「交互式剧情探索与多分支决策系统」。
 
-**[▶ 观看 74 秒演示视频](Mydazuoye/docs/雾港来信-演示视频.mp4)**
+**[▶ 观看 74 秒演示视频](https://bao-baoyi.github.io/hello-test/Mydazuoye/docs/%E9%9B%BE%E6%B8%AF%E6%9D%A5%E4%BF%A1-%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4)**
 
 ---
 
 ## 演示视频
 
-[雾港来信-演示视频.mp4](Mydazuoye/docs/雾港来信-演示视频.mp4) · 74 秒 / 720×1560 / H.264，录制自 DevEco Studio 原生预览器的实际运行画面：
+[雾港来信-演示视频.mp4](https://bao-baoyi.github.io/hello-test/Mydazuoye/docs/%E9%9B%BE%E6%B8%AF%E6%9D%A5%E4%BF%A1-%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4) · 74 秒 / 720×1560 / H.264，录制自 DevEco Studio 原生预览器的实际运行画面：
 
 1. 首页封面与「故事目录」六章标题
 2. 「继续我的旅程」→ 第 01 章「来自七年前的昨天」正文阅读与滑动
